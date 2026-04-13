@@ -1,0 +1,264 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family:Arial, Helvetica, sans-serif;
+}
+body {
+    background-color: rgb(74, 60, 60);
+    color: rgb(61, 56, 56);
+}
+    
+/* ------------------- nav ---------------------------- */
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    height: 86px;
+    align-items: center;
+    padding: 0px 45px;
+    font-size: 24px;
+    background-color: rgb(105, 147, 198);
+
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: white;
+}
+
+nav ul li a:hover{
+    color: black;
+}
+}
+
+/* ------------------- end nav ----------------------- */
+
+/* ------------------- explore -----------------------*/
+
+.explore {
+  list-style: none;
+
+/* important for dropdown positioning */
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+/* button style */
+.dropbtn-explore {
+  background:rgb(105, 147, 198);
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  font-size: 23px;
+  gap: 6px;
+}
+
+/* dropdown hidden */
+.dropdown-explore {
+  display: none;
+  position: absolute;
+  background: #000000;
+  min-width: 2081px;
+  top: 130%;
+  left: -45px;
+  z-index: 1000; /* FIXES BACKGROUND ISSUE */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  padding: 0;
+}
+
+/* show dropdown */
+.dropdown:hover .dropdown-explore {
+  display: block;
+}
+
+/* dropdown links */
+.dropdown-explore li {
+  list-style: none;
+}
+
+.dropdown-explore li a {
+  color: white;
+  padding: 10px;
+  display: block;
+  text-decoration: none;
+}
+
+.dropdown-explore li a:hover {
+  background: #555;
+}
+
+/* arrow animation */
+.arrow {
+  transition: transform 0.3s ease;
+}
+
+.dropdown:hover .arrow {
+  transform: rotate(180deg);
+}
+}
+
+/* ------------------- end explore ------------------ */
+
+/* ------------------- logo ------------------------- */
+
+.logo{
+    display: flex;
+    flex:content;
+    justify-content: center;
+
+img{
+    width: 80px;
+    height: 80px;
+    
+    display: flex;
+}
+}
+
+/* ------------------- end logo --------------------- */
+
+/* ------------------- menu -------------------------- */
+
+.menu {
+  list-style: none;
+
+
+.dropdown {
+  position: relative; /* IMPORTANT */
+  display: inline-block;
+}
+
+.dropbtn-menu {
+  background:rgb(105, 147, 198);
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  cursor: pointer;
+}
+
+.dropdown-menu {
+  position: absolute; /* IMPORTANT */
+  top: 100%;
+  left: 0;
+  background: rgb(0, 0, 0);
+  min-width: 200px;
+  display: none;
+  z-index: 1000; /* FIXES BACKGROUND ISSUE */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.dropdown-menu li {
+  list-style: none;
+}
+
+.dropdown-menu li a {
+  display: block;
+  padding: 10px;
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+}
+
+.dropdown-menu li a:hover {
+  background: #000000;
+}
+
+/* Show dropdown on hover */
+.dropdown:hover .dropdown-menu {
+  display: block;
+}
+}
+/* ------------------- end menu --------------------- */
+
+/* ------------------- multimedia ---------------------*/
+
+.multimedia{
+    display: flex;
+    justify-content: space-between;
+  list-style: none;
+  padding: 19px;
+
+
+/* important for dropdown positioning */
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+/* button style */
+.dropbtn-multimedia {
+  background:rgb(105, 147, 198);
+  border-radius: 30px;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  font-size: 23px;
+  gap: 6px;
+}
+
+/* dropdown hidden */
+.dropdown-multimedia {
+  display: none;
+  position: absolute;
+  background: #333;
+  min-width: 20px;
+  top: 140%;
+  left: -45px;
+  padding: 0;
+}
+
+/* show dropdown */
+.dropdown:hover .dropdown-multimedia {
+  display: block;
+}
+
+/* dropdown links */
+.dropdown-multimedia li {
+  list-style: none;
+}
+
+.dropdown-multimedia li a {
+  color: white;
+  padding: 10px;
+  display: block;
+  text-decoration: none;
+}
+
+.dropdown-multimedia li a:hover {
+  background: #555;
+}
+
+/* arrow animation */
+.arrow {
+  transition: transform 0.3s ease;
+}
+
+.dropdown:hover .arrow {
+  transform: rotate(180deg);
+}
+}
+
+/* ------------------- end multimedia ---------------- */
+
+
+::-webkit-scrollbar {
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1e293b;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #64748b;
+  border-radius: 10px;
+}
